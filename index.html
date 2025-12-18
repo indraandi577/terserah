@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website latihan html dan css inline</title>
+    
+    <style>
+        /* Mengatur dasar tampilan seluruh halaman */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9; /* Warna latar belakang abu-abu muda */
+            color: #333; /* Warna teks utama */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Styling untuk Header (Kepala Halaman) */
+        header {
+            background-color: #4CAF50; /* Hijau cerah */
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Efek bayangan */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* Styling untuk Konten Utama */
+        main {
+            width: 80%; /* Lebar konten 80% */
+            margin: 20px auto; /* Pusatkan konten */
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px; /* Sudut membulat */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #007bff; /* Biru */
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+        }
+        
+        /* Styling untuk Tabel */
+        table {
+            width: 100%;
+            border-collapse: collapse; /* Hilangkan garis ganda */
+            margin: 20px 0;
+            font-size: 0.9em;
+            text-align: left;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border: 1px solid #ddd; /* Garis tipis */
+        }
+
+        thead tr {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2; /* Warna latar baris genap */
+        }
+        
+        tfoot td {
+            font-weight: bold;
+            background-color: #e9ecef;
+        }
+
+        /* Styling untuk Footer */
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+            background-color: #333;
+            color: white;
+            font-size: 0.8em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Selamat Datang di Website latihan html dan css inline</h1>
+    </header>
+
+    <main>
+        <h2>Tentang saya</h2>
+        <p>
+            halo saya indra saya hanya seorang yang haus akan ilmu, disisni saya mencoba belajar koding dan ini sangat menyenangkan
+        </p>
+        <p>
+            saya harap kedepanya saya bisa menciptakan sesuatu yang sangat bisa membantu orang lain
+        </p>
+        
+        <h2>contoh Data Sederhana</h2>
+        <table>
+            <caption>Daftar Item dan Kuantitas</caption>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Nama Item</th>
+                    <th>Kuantitas</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Buku Tulis</td>
+                    <td>50</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Pensil</td>
+                    <td>100</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Penghapus</td>
+                    <td>25</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total Jenis Item</td>
+                    <td>3</td>
+                </tr>
+            </tfoot>
+        </table>
+
+    </main>
+
+    <footer>
+        <p>&copy; website ini dibuat dengan sepenuh hati dan bantuan ai</p>
+    </footer>
+
+</body>
+</html>
